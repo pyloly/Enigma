@@ -7,7 +7,7 @@ A console-based Java project that demonstrates text encryption and decryption us
 
 ## Presentation
 
-[Open the project presentation](PASTE_PRESENTATION_LINK_HERE)
+[Open the project presentation](https://canva.link/x1k940rw0ff2p44)
 
 ## Video Demonstration
 
@@ -139,23 +139,23 @@ Add screenshots of the **actual running program** to the repository, then update
 
 ### Main menu
 
-![Main menu]
+
 <img width="963" height="435" alt="Снимок экрана 2026-12-14 121601" src="https://github.com/user-attachments/assets/5009a77a-23ca-4638-959c-782c10361542" />
 
 
 ### Encryption example
 
-![Encryption example]
+
 <img width="932" height="344" alt="Снимок экрана 2026-12-14 121617" src="https://github.com/user-attachments/assets/aec2d001-9de0-4de5-981b-1b3ac245bcfd" />
 
 
 ### Decryption example
 
-![Decryption example]
+
 <img width="949" height="229" alt="Снимок экрана 2026-12-14 121638" src="https://github.com/user-attachments/assets/b64fd654-9e36-4851-8c72-a96e8a8e1626" />
 
 
-> Create a `screenshots/` folder in the repository and place the corresponding PNG files there. These image paths are placeholders until you add your screenshots.
+
 
 ## 7. How to Run
 
@@ -180,26 +180,10 @@ java -cp src EnigmaCode
 
 If your IDE is used, open the `src` folder as the source folder and run `EnigmaCode.java`.
 
-## 8. Testing
 
-The supplied project archive contains Java source files only. It does **not** include a separate automated test suite or input/output test files.
 
-For the final submission, add at least 10 test cases in separate input and expected-output files. Include normal cases and edge cases such as:
 
-- A message containing uppercase letters
-- A message containing lowercase letters
-- A message containing spaces
-- A message containing supported symbols
-- A message containing characters outside the supported alphabet
-- A one-character message
-- A message containing only spaces
-- A longer message
-- An empty message (if empty input is intended to be supported)
-- Invalid or incomplete encrypted input
-
-Record the actual program output for each test. Do not mark a test as passed until you have run it and checked the result.
-
-## 9. Project Structure
+## 8. Project Structure
 
 ```text
 EnigmaProject-java/
