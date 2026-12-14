@@ -1,5 +1,4 @@
-<img width="963" height="435" alt="Снимок экрана 2026-12-14 121601" src="https://github.com/user-attachments/assets/b7dccac1-00b3-4645-81c3-cece33071f32" />
-<img width="963" height="435" alt="Снимок экрана 2026-12-14 121601" src="https://github.com/user-attachments/assets/1f2db4e9-2a5f-42c5-8fee-daa70c48e330" />
+
 # Enigma Cipher Prototype (Java)
 
 A console-based Java project that demonstrates text encryption and decryption using a **key-generated substitution alphabet**. The program also stores rotor-like settings with the encrypted message and uses those settings to search for a matching key during decryption.
@@ -150,7 +149,7 @@ Add screenshots of the **actual running program** to the repository, then update
 
 ### Decryption example
 
-![Decryption example](![Uploading Снимок экрана 2026-12-14 121638.png…]()
+![Decryption example](<img width="949" height="229" alt="Снимок экрана 2026-12-14 121638" src="https://github.com/user-attachments/assets/b64fd654-9e36-4851-8c72-a96e8a8e1626" />
 )
 
 > Create a `screenshots/` folder in the repository and place the corresponding PNG files there. These image paths are placeholders until you add your screenshots.
