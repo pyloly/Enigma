@@ -139,18 +139,21 @@ Add screenshots of the **actual running program** to the repository, then update
 
 ### Main menu
 
-![Main menu](<img width="963" height="435" alt="Снимок экрана 2026-12-14 121601" src="https://github.com/user-attachments/assets/5009a77a-23ca-4638-959c-782c10361542" />
-)
+![Main menu]
+<img width="963" height="435" alt="Снимок экрана 2026-12-14 121601" src="https://github.com/user-attachments/assets/5009a77a-23ca-4638-959c-782c10361542" />
+
 
 ### Encryption example
 
-![Encryption example](<img width="932" height="344" alt="Снимок экрана 2026-12-14 121617" src="https://github.com/user-attachments/assets/aec2d001-9de0-4de5-981b-1b3ac245bcfd" />
-)
+![Encryption example]
+<img width="932" height="344" alt="Снимок экрана 2026-12-14 121617" src="https://github.com/user-attachments/assets/aec2d001-9de0-4de5-981b-1b3ac245bcfd" />
+
 
 ### Decryption example
 
-![Decryption example](<img width="949" height="229" alt="Снимок экрана 2026-12-14 121638" src="https://github.com/user-attachments/assets/b64fd654-9e36-4851-8c72-a96e8a8e1626" />
-)
+![Decryption example]
+<img width="949" height="229" alt="Снимок экрана 2026-12-14 121638" src="https://github.com/user-attachments/assets/b64fd654-9e36-4851-8c72-a96e8a8e1626" />
+
 
 > Create a `screenshots/` folder in the repository and place the corresponding PNG files there. These image paths are placeholders until you add your screenshots.
 
