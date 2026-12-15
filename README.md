@@ -11,7 +11,7 @@ A console-based Java project that demonstrates text encryption and decryption us
 
 ## Video Demonstration
 
-[Watch the project demonstration](PASTE_VIDEO_LINK_HERE)
+[Watch the project demonstration]()
 
 ## 1. Project Overview
 
