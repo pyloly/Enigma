@@ -15,7 +15,7 @@ public class EnigmaCode {
                 System.out.print("Enter Text : ");
                 String text = in.nextLine();
 
-                long key = EnigmaKey.eKey();   // новый ключ для каждого сообщения
+                long key = EnigmaKey.eKey();  
                 String cipher = EnigmaProtatip.generateCipher(key);
                 EnigmaKey.Settings s = EnigmaKey.rotarKey(key);
 
@@ -37,7 +37,7 @@ public class EnigmaCode {
 
                 int[] rotors = new int[3];
                 for (int i = 0; i < 3; i++) {
-                    rotors[i] = textRotors.charAt(i) - '0';   // символ-цифра -> число
+                    rotors[i] = textRotors.charAt(i) - '0';  
                 }
                 int[] positions = EnigmaMain.decode(textPositions);
 
