@@ -10,8 +10,8 @@ A console-based Java project that demonstrates text encryption and decryption us
 [Open the project presentation](https://canva.link/x1k940rw0ff2p44)
 
 ## Video Demonstration
-
-[Watch the project demonstration]()
+[Watch the project demonstration(Canva)](https://canva.link/neef66zdlil7ris)
+[Watch the project demonstration](https://drive.google.com/file/d/1DLGzuz6FGL-B1ADBZQNU1RsbEJMYjlgq/view?usp=vids_web)
 
 ## 1. Project Overview
 
